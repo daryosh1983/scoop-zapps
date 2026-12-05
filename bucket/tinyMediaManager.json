@@ -1,5 +1,5 @@
 {
-    "version": "5.3.3",
+    "version": "5.3.5",
     "description": "tinyMediaManager is a media management tool written in Java/Swing. It is written to provide metadata for the Kodi Media Center (formerly known as XBMC), MediaPortal and Plex media server",
     "homepage": "https://www.tinymediamanager.org/",
     "license": {
@@ -20,8 +20,8 @@
             "regex": "$sha256"
         }
     },
-    "url": "https://release.tinymediamanager.org/v4/dist/tmm_5.3.3_windows-amd64.zip",
-    "hash": "07f5d38cf9419d9e395d9c808edbdb194f87af6d37a0e09e866b73fe1f77f820",
+    "url": "https://release.tinymediamanager.org/v4/dist/tmm_5.3.5_windows-amd64.zip",
+    "hash": "f5dca4692f1008e806d7c4a6a384aca5c2a15d025efd167e45b7bb71ee281a5d",
     "bin": "tinyMediaManagerCMD.exe",
     "shortcuts": [
         [
